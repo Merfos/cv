@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oleh - Lead Product Designer</title>
+    <meta name="description" content="Portfolio of Oleh, a Lead Product Designer shaping digital experiences for the right user, at the right time.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <main class="portfolio-container">
+        <!-- Background Gradient overlay -->
+        <div class="bg-gradient"></div>
+
+        <div class="content-wrapper">
+            <!-- Left Column -->
+            <div class="left-col">
+                <!-- Logo -->
+                <div class="logo-wrapper reveal-item">
+                    <img src="assets/39f9364ee1d0baf8e9cf482ade9655bfbc45d078.svg" alt="Oleh Logo" class="logo-img">
+                </div>
+
+                <!-- Headline & Contacts -->
+                <div class="info-section">
+                    <h1 class="headline reveal-item">
+                        I’m Oleh, a Lead Product Designer shaping digital experiences for the right user, at the right time.
+                    </h1>
+
+                    <div class="contact-links reveal-item">
+                        <a href="#" class="contact-pill email-pill" id="email-copy-btn" data-email="oleh.brukh@gmail.com">
+                            <div class="pill-content default-state">
+                                <span class="email-text">oleh.brukh@gmail.com</span>
+                                <img src="assets/3db5c7cdc652b619039da529f6ae18bcfcea68af.svg" alt="Copy Email" class="icon">
+                            </div>
+                            <div class="pill-content copied-state">
+                                <span class="email-text">Copied to clipboard!</span>
+                                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'></circle><polyline points='8 12 11 15 16 9'></polyline></svg>" alt="Copied" class="icon">
+                            </div>
+                        </a>
+                        <a href="#" class="contact-pill social-pill medium-pill">
+                            <div class="social-icon-wrap">
+                                <img src="assets/3e8df785e00917f6ccf2c218e6f65c10d764b8ca.svg" alt="Medium" class="icon social-icon-default">
+                                <svg class="icon social-icon-hover" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </div>
+                        </a>
+                        <a href="#" class="contact-pill social-pill linkedin-pill">
+                            <div class="social-icon-wrap">
+                                <img src="assets/ff0b8558480fe0e696c642012c614999392c62d9.svg" alt="LinkedIn" class="icon social-icon-default">
+                                <svg class="icon social-icon-hover" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Scrolling Logos -->
+                <div class="marquee-container reveal-item">
+                    <div class="marquee-track">
+                        <img src="assets/0b58513e601cd105f8c52b75630f15288c3c0734.png" alt="Logos" class="marquee-img">
+                        <img src="assets/0b58513e601cd105f8c52b75630f15288c3c0734.png" alt="Logos" class="marquee-img">
+                        <img src="assets/0b58513e601cd105f8c52b75630f15288c3c0734.png" alt="Logos" class="marquee-img">
+                        <img src="assets/0b58513e601cd105f8c52b75630f15288c3c0734.png" alt="Logos" class="marquee-img">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="right-col">
+                <!-- Segment Control — sits above scroll area, never covered -->
+                <div class="segment-container" data-active="0">
+                    <div class="segment-slider"></div>
+                    <button class="segment-btn active" data-index="0" data-target="work">Work</button>
+                    <button class="segment-btn" data-index="1" data-target="experience">Experience</button>
+                    <button class="segment-btn" data-index="2" data-target="about">About</button>
+                </div>
+
+                <!-- Scrollable content area — clipped hard at segment bottom edge -->
+                <div class="right-col-scroll-wrapper" id="scroll-wrapper">
+                <div class="right-col-scroll" id="scroll-container">
+                    <!-- Work Content -->
+                    <div class="segment-content active" id="content-work">
+                    <div class="project-card land-item land-delay-1">
+                        <div class="card-inner">
+                            <img src="assets/project-aibeta.jpg" alt="AI Beta Project" class="project-img object-cover-top">
+                        </div>
+                    </div>
+                    <div class="project-card land-item land-delay-2">
+                        <div class="card-inner">
+                            <img src="assets/project-sui.jpg" alt="Sui Project" class="project-img">
+                        </div>
+                    </div>
+                    <div class="project-card land-item land-delay-3">
+                        <div class="card-inner">
+                            <img src="assets/project-abstract.jpg" alt="Abstract Project" class="project-img object-cover-center">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Content -->
+                <div class="segment-content" id="content-experience">
+                    <div class="experience-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-header">
+                                <span class="timeline-company">Lovable</span>
+                                <span class="timeline-date">2024 - Present</span>
+                            </div>
+                            <div class="timeline-role">Lead Product Designer</div>
+                            <p class="timeline-desc">Leading design for AI-driven software development tools, crafting interface paradigms that allow anyone to build full-stack web applications.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-header">
+                                <span class="timeline-company">Perplexity</span>
+                                <span class="timeline-date">2022 - 2024</span>
+                            </div>
+                            <div class="timeline-role">Senior Product Designer</div>
+                            <p class="timeline-desc">Designed core search and visualization features for conversational answer engines, focusing on clarity, trust, and speed of information access.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-header">
+                                <span class="timeline-company">Twilio</span>
+                                <span class="timeline-date">2020 - 2022</span>
+                            </div>
+                            <div class="timeline-role">Product Designer</div>
+                            <p class="timeline-desc">Shaped developer platforms, notification consoles, and API integration dashboards to simplify complex communication workflows.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Content -->
+                <div class="segment-content" id="content-about">
+                    <div class="about-section">
+                        <div class="about-card">
+                            <h2 class="about-heading">Design Philosophy</h2>
+                            <p class="about-text">I believe in design that is invisible yet impactful. My work is focused on reducing cognitive load, creating seamless micro-interactions, and aligning business goals with human needs.</p>
+                        </div>
+                        <div class="about-card">
+                            <h2 class="about-heading">Skills & Expertise</h2>
+                            <div class="about-tags">
+                                <span class="about-tag">Product Strategy</span>
+                                <span class="about-tag">Interaction Design</span>
+                                <span class="about-tag">Design Systems</span>
+                                <span class="about-tag">Prototyping</span>
+                                <span class="about-tag">Figma API</span>
+                                <span class="about-tag">Frontend Dev</span>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div> <!-- /.right-col-scroll -->
+                </div> <!-- /.right-col-scroll-wrapper -->
+            </div> <!-- /.right-col -->
+        </div>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
